@@ -1,0 +1,12 @@
+# Example configuration for a large model
+
+workload:
+  batch_size: 2048
+  model_dim: 12288
+  hidden_dim: 49152
+  precision_bytes: 2
+
+mesh:
+  x: 8
+  y: 8
+  z: 2
